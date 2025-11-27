@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="TOP_CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.passwordmanager.controller.DashboardController"
+      stylesheets="@../css/app.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Title -->
+    <Label text="Password Vault Dashboard"
+           styleClass="title-label"/>
+
+    <!-- Table -->
+    <TableView fx:id="table" prefHeight="350" prefWidth="500">
+        <columns>
+            <TableColumn fx:id="websiteCol" text="Website" prefWidth="250"/>
+            <TableColumn fx:id="usernameCol" text="Username" prefWidth="250"/>
+        </columns>
+    </TableView>
+
+    <!-- Button Row -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Add Password"     onAction="#onAddPassword"      styleClass="primary-btn"/>
+        <Button text="Delete Selected"   onAction="#onDelete"           styleClass="danger-btn"/>
+        <Button text="Copy Username"     onAction="#onCopyUsername"     styleClass="secondary-btn"/>
+        <Button text="Copy Password"     onAction="#onCopyPassword"     styleClass="secondary-btn"/>
+        <Button text="Export Vault"      onAction="#onExportVault"      styleClass="primary-btn"/>
+    </HBox>
+
+</VBox>

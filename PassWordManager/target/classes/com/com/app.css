@@ -1,0 +1,152 @@
+/* ----------------------------------------------------
+   GLOBAL STYLES
+---------------------------------------------------- */
+.root {
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f4f6fa;
+}
+
+/* Layout elements */
+.vbox, .hbox {
+    -fx-padding: 20px;
+}
+
+/* ----------------------------------------------------
+   TITLES
+---------------------------------------------------- */
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e3a59;
+}
+
+/* ----------------------------------------------------
+   BUTTONS – GLOBAL
+---------------------------------------------------- */
+.button {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #6aaaff;
+}
+
+.button:pressed {
+    -fx-background-color: #2f6bb3;
+}
+
+/* Secondary Button */
+.button-secondary {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #d5d5d5;
+}
+
+/* Dashboard Primary Buttons */
+.primary-btn {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-padding: 8 16;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #66d56f;
+}
+
+.danger-btn {
+    -fx-background-color: #E53935;
+    -fx-text-fill: white;
+    -fx-padding: 8 16;
+    -fx-background-radius: 8;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #ff554f;
+}
+
+.secondary-btn {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+    -fx-padding: 8 16;
+    -fx-background-radius: 8;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #4daaff;
+}
+
+/* ----------------------------------------------------
+   INPUT FIELDS
+---------------------------------------------------- */
+.text-field, .password-field {
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+    -fx-border-color: #cfd6e6;
+    -fx-border-radius: 6;
+    -fx-background-color: white;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #4a90e2;
+}
+
+/* ----------------------------------------------------
+   TABLE VIEW
+---------------------------------------------------- */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #d3d9e9;
+}
+
+.table-column {
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-row-cell {
+    -fx-border-color: #eeeeee;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+}
+
+/* ----------------------------------------------------
+   STATUS LABEL
+---------------------------------------------------- */
+.status-label {
+    -fx-text-fill: #666;
+    -fx-font-size: 13px;
+}
+
+/* ----------------------------------------------------
+   PASSWORD STRENGTH BAR
+---------------------------------------------------- */
+.progress-bar {
+    -fx-accent: #4a90e2;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.weak-bar > .bar {
+    -fx-background-color: red !important;
+}
+
+.medium-bar > .bar {
+    -fx-background-color: orange !important;
+}
+
+.strong-bar > .bar {
+    -fx-background-color: green !important;
+}

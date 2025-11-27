@@ -1,0 +1,13 @@
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\controller\AddPasswordController.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\controller\DashboardController.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\controller\LoginController.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\controller\LoginSession.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\controller\SetupController.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\db\Database.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\Main.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\model\PasswordEntry.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\security\AESUtil.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\security\HashUtil.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\util\ExportService.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\util\PasswordGenerator.java
+K:\Intellij Workspace\java workspace\PassWordManager\src\main\java\com\passwordmanager\util\PasswordStrength.java
